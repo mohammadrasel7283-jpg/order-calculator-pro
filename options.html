@@ -1,0 +1,24 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><title>Order Calculator – Settings</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;max-width:860px;margin:20px auto;padding:0 14px;color:#1b1f24}
+@media (prefers-color-scheme:dark){body{background:#1e2226;color:#e8eaed}textarea{background:#14171a;color:#e8eaed}}
+textarea{width:100%;box-sizing:border-box;height:240px;font:13px/1.4 system-ui,sans-serif;padding:6px}
+button{font:inherit;padding:8px 16px;border:0;border-radius:6px;background:#1a7f37;color:#fff;cursor:pointer;margin-right:8px}
+button.g{background:#667085}.m{color:#667085;font-size:13px}h2{font-size:16px;margin-top:22px}label{display:block;margin:4px 0}
+</style></head><body>
+<h1>🧮 Order Calculator Pro – Settings</h1>
+<p class="m"><b>Alt+Shift+C</b>: select the customer's message on any page → memo is calculated &amp; copied.<br>
+<b>Alt+Shift+X</b>: open the popup (auto-pastes the copied message). Change keys at <b>chrome://extensions/shortcuts</b>.</p>
+<h2>1. Product list <span class="m" id="pc"></span></h2>
+<p class="m">Lines like “1. ওটমিল - 250 GM :: 420 টাকা”. Edit prices here.</p>
+<textarea id="pl"></textarea>
+<h2>2. Number lists <span class="m" id="nc"></span></h2>
+<p class="m">Your numbered trial-pack lists (১. নাম, ২৫০ গ্রাম : ২২০ টাকা). Paste all lists together; each list starts at number 1 and can have a title line.</p>
+<textarea id="nl"></textarea>
+<h2>3. Options</h2>
+<label><input type="checkbox" id="ac"> Copy automatically after every change</label>
+<label><input type="checkbox" id="bq"> Use “[2 টা] 380 টাকা” style instead of repeating lines</label>
+<label><input type="checkbox" id="ap"> Popup: auto-paste the copied customer message</label>
+<p><button id="sv">Save</button><button class="g" id="rs">Restore built-in lists</button><span id="ok" class="m"></span></p>
+<script src="logic.js"></script><script src="defaults.js"></script><script src="options.js"></script>
+</body></html>

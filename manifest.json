@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Order Calculator Pro",
+  "version": "3.0",
+  "description": "Select a customer's message, press a shortcut, and the order memo is calculated and copied. Handles vertical & horizontal lists, number lists, manual sizes.",
+  "permissions": [
+    "storage",
+    "clipboardWrite",
+    "clipboardRead",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Order Calculator",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "commands": {
+    "calc-selection": {
+      "suggested_key": {
+        "default": "Alt+Shift+C"
+      },
+      "description": "Calculate the selected text and copy the memo"
+    },
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+X"
+      },
+      "description": "Open the calculator popup"
+    }
+  }
+}
